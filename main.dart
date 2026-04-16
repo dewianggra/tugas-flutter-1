@@ -56,7 +56,7 @@ class ProfilePage extends StatelessWidget {
 
             // Email
             const Text(
-              "dewi.anggraini@email.com",
+              "240103093@mhs.udb.ach.id",
               style: TextStyle(
                 color: Colors.grey,
               ),
